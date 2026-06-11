@@ -1,0 +1,16 @@
+# Архивы / redundant archives
+*.zip
+*.tar.gz
+
+# Локальные данные (создаются автоматически, содержат абсолютные пути)
+programs.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

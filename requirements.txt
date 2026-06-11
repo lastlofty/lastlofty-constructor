@@ -1,0 +1,15 @@
+# Lastlofty Constructor - Requirements
+# Python 3.7+ required
+
+# Стандартные библиотеки (включены в Python):
+# - tkinter
+# - json
+# - os
+# - subprocess
+# - sys
+# - random
+# - time
+# - threading
+# - datetime
+
+# Дополнительные зависимости не требуются
